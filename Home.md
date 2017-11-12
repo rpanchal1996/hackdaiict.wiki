@@ -30,20 +30,30 @@ Our monitoring pipeline helps track agricultural stress and issue broadcast noti
 
 ### Pipeline for connecting Farmers for P2P Resource-sharing
 
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/4.png" height="480" width="200">
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/1.png" height="480" width="200">
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/2.png" height="480" width="200">
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/3.png" height="480" width="200">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/4.png" height="430" width="200">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/1.png" height="430" width="200">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/2.png" height="430" width="200">
 
 Future scope for this could involve handling payments and pricing on our platform.
 
 ### Crop Recommendations:
 
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac1.png" height="480" width="600">
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac5.png" height="480" width="600">
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac6.png" height="480" width="600">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac1.png" height="480" width="720">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac5.png" height="480" width="720">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac6.png" height="480" width="720">
 
 Recommendations are made based on historical data, providing an advantage over heuristics-based approaches.
+
+### Monitoring Pipeline:
+
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac8.png" height="480" width="720">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac3.png" height="480" width="720">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac4.png" height="480" width="720">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac7.png" height="480" width="720">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/3.png" height="430" width="200">
+
+This provides advance status monitoring for most parameters within a given region thus providing a means to avoid disasters and agricultural catastrophes.
+
 
 ### Meet the Team:
 
