@@ -39,10 +39,10 @@ Avais is a final-year student, also from CS, working on the backend and microser
 
 Rudresh is the "coder" that stayed up all of the last night working on streamlining core workflows, building APIs and end points, and working on the backend of the webapp. He is also in the final year of his studies and claims that he will pass out soon (pun unintended).
 
-![Vishal Jain](http://www.anonews.co/wp-content/uploads/2016/02/jag_360000-1000x600.jpg =250x250)
+![Vishal Jain](http://www.anonews.co/wp-content/uploads/2016/02/jag_360000-1000x600.jpg){height: 250}
 
 Vishal is the dark horse, the frontend engineer behind most of the amazeballs data visualisations we have incorporated. He has also worked tirelessly to make the most of all the free meals on offer, making up for the food spared when the rest of his team members weren't hungry enough.
 
-![Swapneel Mehta](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAy7AAAAJDcxYmEyYmFmLTE1MGEtNGQ4Mi04ZjU1LTg0YTdkNmUzZGM2ZQ.jpg =250x250)
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAy7AAAAJDcxYmEyYmFmLTE1MGEtNGQ4Mi04ZjU1LTg0YTdkNmUzZGM2ZQ.jpg" height="50" width="50">
 
 Swapneel is also a soon-to-be alumnus at DJ Sanghvi College of Engineering. He's spent time working on the recommendations workflow along with the templates for the webapp. The original proponent of HackDAIICT in the college along with Rudresh and Avais, he's contributed towards approximately one-third of the participation in the event. Please feel free to contribute to his career via PayPal.
