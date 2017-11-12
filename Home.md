@@ -28,9 +28,9 @@ Our monitoring pipeline helps track agricultural stress and issue broadcast noti
 
 ## Screenshots:
 
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/1.png" height="500" width="170">
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/2.png" height="500" width="170">
-<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/3.png" height="500" width="170">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/1.png" height="480" width="200">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/2.png" height="480" width="200">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/3.png" height="480" width="200">
 
 
 ### Meet the Team:
