@@ -77,7 +77,7 @@ Avais is a final-year student, also from CS, working on the backend and microser
 
 Rudresh is the "coder" that stayed up all of the last night working on streamlining core workflows, building APIs and end points, and working on the backend of the webapp. He is also in the final year of his studies and claims that he will 'pass out' soon (pun unintended).
 
-<img src="http://www.anonews.co/wp-content/uploads/2016/02/jag_360000-1000x600.jpg" height="150" width="150">
+<img src="https://avatars3.githubusercontent.com/u/25360539?s=400&v=4" height="150" width="150">
 
 Vishal is the dark horse, the frontend engineer behind most of the amazeballs data visualisations we have incorporated. He has also worked tirelessly to make the most of all the free meals on offer, making up for the food spared when the rest of his team members weren't hungry enough.
 
