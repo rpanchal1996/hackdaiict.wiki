@@ -8,6 +8,8 @@ An end-to-end agricultural management solution for both farmers as well as agric
 
 We have provided an offline solution to encourage P2P resource-sharing, doubling up as a source of passive income. Farmers may now list their tractors and other resources up for sharing in order to reduce costs and promote collaboration.
 
+We provide an SMS-based system, making no assumptions about technical know-how for the farmer. This allows us to provide a very realistic implementation for the system.
+
 * Crop Recommendation:
 
 Land use details and crop recommendations form the core feature for farmers seeking more information about agricultural and crop-specific practices. Further, we leverage historical data to provide solid evidence backing our recommendations. 
@@ -26,7 +28,7 @@ Our monitoring pipeline helps track agricultural stress and issue broadcast noti
 
 ## Screenshots:
 
-![](https://github.com/rpanchal1996/hackdaiict/blob/master/1.png)
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/1.png" height="200" width="70">
 
 
 ### Meet the Team:
