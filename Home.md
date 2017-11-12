@@ -28,10 +28,22 @@ Our monitoring pipeline helps track agricultural stress and issue broadcast noti
 
 ## Screenshots:
 
+### Pipeline for connecting Farmers for P2P Resource-sharing
+
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/4.png" height="480" width="200">
 <img src="https://github.com/rpanchal1996/hackdaiict/blob/master/1.png" height="480" width="200">
 <img src="https://github.com/rpanchal1996/hackdaiict/blob/master/2.png" height="480" width="200">
 <img src="https://github.com/rpanchal1996/hackdaiict/blob/master/3.png" height="480" width="200">
 
+Future scope for this could involve handling payments and pricing on our platform.
+
+### Crop Recommendations:
+
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac1.png" height="480" width="600">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac5.png" height="480" width="600">
+<img src="https://github.com/rpanchal1996/hackdaiict/blob/master/dac6.png" height="480" width="600">
+
+Recommendations are made based on historical data, providing an advantage over heuristics-based approaches.
 
 ### Meet the Team:
 
