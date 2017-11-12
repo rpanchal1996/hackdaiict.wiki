@@ -27,19 +27,19 @@ Our monitoring pipeline helps track agricultural stress and issue broadcast noti
 
 ### Meet the Team:
 
-![Krisha Mehta](https://images.gr-assets.com/users/1428918198p6/39881330.jpg =250x250)
+<img src="https://images.gr-assets.com/users/1428918198p6/39881330.jpg" height="50" width="50">
 
 Krisha is a rising junior who has worked on the integration of templates and views into the project. She is best known for her past internship at CodeBreak. Fortunately, she avoided that job title at HackDAIICT :) Krisha also contributed in great part to the dietary fulfillment of the team by providing much-needed sugary biscuits in the wee hours of the night.
 
-![Avais Pagarkar](http://www.ccdev.in/wp-content/uploads/2015/11/my-luv.jpg =250x250)
+<img src="http://www.ccdev.in/wp-content/uploads/2015/11/my-luv.jpg" height="50" width="50">
 
 Avais is a final-year student, also from CS, working on the backend and microservices along with the offline functionality of the webapp. A former Google Summer of Code participant, he likes to spend his time playing around with Python and Tensorflow.
 
-![Rudresh Panchal](http://www.kiceducation.com/wp-content/uploads/2016/03/Rudresh.jpg =250x250)
+<img src="http://www.kiceducation.com/wp-content/uploads/2016/03/Rudresh.jpg" height="50" width="50">
 
-Rudresh is the "coder" that stayed up all of the last night working on streamlining core workflows, building APIs and end points, and working on the backend of the webapp. He is also in the final year of his studies and claims that he will pass out soon (pun unintended).
+Rudresh is the "coder" that stayed up all of the last night working on streamlining core workflows, building APIs and end points, and working on the backend of the webapp. He is also in the final year of his studies and claims that he will 'pass out' soon (pun unintended).
 
-![Vishal Jain](http://www.anonews.co/wp-content/uploads/2016/02/jag_360000-1000x600.jpg){height: 100, width: 100}
+<img src="http://www.anonews.co/wp-content/uploads/2016/02/jag_360000-1000x600.jpg" height="50" width="50">
 
 Vishal is the dark horse, the frontend engineer behind most of the amazeballs data visualisations we have incorporated. He has also worked tirelessly to make the most of all the free meals on offer, making up for the food spared when the rest of his team members weren't hungry enough.
 
