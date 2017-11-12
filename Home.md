@@ -12,12 +12,19 @@ We provide an SMS-based system, making no assumptions about technical know-how f
 
 * Crop Recommendation:
 
-Land use details and crop recommendations form the core feature for farmers seeking more information about agricultural and crop-specific practices. Further, we leverage historical data to provide solid evidence backing our recommendations. 
+Land use details and crop recommendations form the core feature for farmers seeking more information about agricultural and crop-specific practices. 
+
+We leverage historical data over predictive analytics and heuristics-based algorithms, in order to provide solid evidence backing our recommendations. 
+
+Offers future scope to plan to implement a model that can incorporate richer feature vectors given the availability of high-density data. 
 
 * Weather Alerts:
 
-Our monitoring pipeline helps track agricultural stress and issue broadcast notifications to affected stakeholders in order to prepare them for such weather conditions. Further, we allow for the validation of this data using their firsthand experience in order to improve future predictions.
+Our monitoring pipeline helps track agricultural stress and issue broadcast notifications to affected stakeholders in order to prepare them for such weather conditions. 
 
+Further, we allow for the validation of this data using their firsthand experience in order to improve future predictions.
+
+Agricultural Stress broadcast notifications and validation is made possible using our offline notification system.
 
 ### Technical Details:
 
