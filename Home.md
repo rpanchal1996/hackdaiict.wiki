@@ -24,6 +24,10 @@ Our monitoring pipeline helps track agricultural stress and issue broadcast noti
 * Integrated the Twilio and Message91 SMS APIs.
 * Built with HTML5, CSS3, jQuery, and Twitter's Bootstrap Framework.
 
+## Screenshots:
+
+![](https://github.com/rpanchal1996/hackdaiict/blob/master/1.png)
+
 
 ### Meet the Team:
 
