@@ -1,5 +1,4 @@
 # Farmeasy
-==========
 
 An end-to-end agricultural management solution for both farmers as well as agricultural authorities.
 
@@ -16,3 +15,12 @@ Land use details and crop recommendations form the core feature for farmers seek
 * Weather Alerts:
 
 Our monitoring pipeline helps track agricultural stress and issue broadcast notifications to affected stakeholders in order to prepare them for such weather conditions. Further, we allow for the validation of this data using their firsthand experience in order to improve future predictions.
+
+
+### Technical Details:
+
+* Runs on Django 1.10.
+* Utilised the opendata.gov.in, MOSDAC, and VEDAS datasets for open-source, time-series data.
+* Integrated the Twilio and Message91 SMS APIs.
+* Built with HTML5, CSS3, jQuery, and Twitter's Bootstrap Framework.
+
